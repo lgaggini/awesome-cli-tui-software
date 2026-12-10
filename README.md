@@ -176,6 +176,7 @@
 ## <a name="tooling"></a>tooling
 
 - [alacritty/alacritty](https://github.com/alacritty/alacritty) - A cross-platform, OpenGL terminal emulator.
+- [AllRates-Today/python-currency-cli](https://github.com/AllRates-Today/python-currency-cli) - Currency converter for the command line that uses official central bank rates.
 - [dvorka/hstr](https://github.com/dvorka/hstr) - Bash and zsh shell history suggest box - easily view, navigate, search and manage your command history.
 - [GitHub - zimfw/zimfw](https://github.com/zimfw/zimfw?tab=readme-ov-file) - Zim: Modular, customizable, and blazing fast Zsh framework
 - [gpakosz/.tmux](https://github.com/gpakosz/.tmux) - 🇫🇷 Oh My Tmux! Pretty & versatile tmux configuration made with ❤️ (imho the best tmux configuration that just works)
