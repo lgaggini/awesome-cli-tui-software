@@ -145,6 +145,7 @@
 
 ## <a name="monitoring"></a>monitoring
 
+- [AI-Labz-AI/atlas-care-core](https://github.com/AI-Labz-AI/atlas-care-core) - Read-only macOS CLI that samples CPU activity, memory pressure, swap and available storage while a Mac feels slow, then explains what it measured
 - [facebookincubator/below](https://github.com/facebookincubator/below) - A time traveling resource monitor for modern Linux systems
 - [iovisor/bcc](https://github.com/iovisor/bcc) - BCC - Tools for BPF-based Linux IO analysis, networking, monitoring, and more
 - [luoyuctl/agenttrace](https://github.com/luoyuctl/agenttrace) - TUI observability for AI coding agents: trace cost, tokens, tool failures, latency, anomalies, health, diffs, and CI gates across Claude Code, Codex CLI, Gemini CLI, Aider, Cursor exports, and more.
