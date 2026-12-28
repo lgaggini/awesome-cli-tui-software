@@ -175,6 +175,8 @@
 
 ## <a name="tooling"></a>tooling
 
+- [BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI compatibility checks, Vite integration, and CI release validation (MIT).
+
 - [alacritty/alacritty](https://github.com/alacritty/alacritty) - A cross-platform, OpenGL terminal emulator.
 - [dvorka/hstr](https://github.com/dvorka/hstr) - Bash and zsh shell history suggest box - easily view, navigate, search and manage your command history.
 - [GitHub - zimfw/zimfw](https://github.com/zimfw/zimfw?tab=readme-ov-file) - Zim: Modular, customizable, and blazing fast Zsh framework
